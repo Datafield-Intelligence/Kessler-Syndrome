@@ -1,7 +1,7 @@
 # How Target Density and Encounter Routing Shape the Onset and Size of Debris Cascades
 
 **Mark M. Bailey · DataField Intelligence**  
-Code and aggregate synthetic data for preprint v0.9
+Code and aggregate synthetic data for research preprint.
 
 This repository reproduces the deterministic checks and both figures in the preprint. The model asks how rearranging a fixed inventory across four regions changes the onset of a cascade and the regional losses after escape. Its densities are synthetic. They do not estimate a critical density for an orbital shell.
 
