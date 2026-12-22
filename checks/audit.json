@@ -1,0 +1,13 @@
+{
+  "total_histories": 42000,
+  "distinct_starts": 42000,
+  "completed": 42000,
+  "censored": 0,
+  "hits": 26061731,
+  "births_including_originals": 78436690,
+  "losses": 52374959,
+  "raw_ledger_sha256": "78209bf7c6176245267019e23bb61efd8306a5c6b737416f87e7f9a99b884504",
+  "ledger_records": 26061731,
+  "cells": 84,
+  "decision": "PASS"
+}

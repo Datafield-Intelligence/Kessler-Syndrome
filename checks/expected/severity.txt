@@ -1,0 +1,48 @@
+
+M/M
+a_star            0.7136622978
+alpha             0.4670743212
+b                 0.0251253509
+c                 37.1795261520
+v_H               0.4779675930
+v_L               0.0220324070
+ell_H             1.0394698938
+ell_L             0.1437462966
+d_H               0.0803961064
+d_L               0.0029372269
+psi_H             0.1563297058
+psi_L             -0.0019147963
+stable_pair       -0.2337115393
+stable_H          -0.3654481367
+stable_L          -0.3535537651
+loss_H            2.9890891399
+loss_L            0.1092047061
+loss_total        6.1965876920
+fraction_H        2.7922535621
+fraction_L        0.3060402839
+fraction_all      2.1707002425
+
+M/D
+a_star            0.8659678870
+alpha             0.3849257442
+b                 0.0175261794
+c                 43.9258022029
+v_H               0.4158327492
+v_L               0.0841672508
+ell_H             1.0707996797
+ell_L             0.6502104420
+d_H               0.0708770071
+d_L               0.0124563263
+psi_H             0.1184292014
+psi_L             0.0296381401
+stable_pair       -0.3202795119
+stable_H          -0.2082490830
+stable_L          -0.3429551987
+loss_H            3.1133293931
+loss_L            0.5471541238
+loss_total        7.3209670338
+fraction_H        2.3968012671
+fraction_L        1.2636822498
+fraction_all      2.1135215128
+
+PASS. Exact identities, signs, normalization and slope orderings.

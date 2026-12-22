@@ -1,0 +1,29 @@
+
+M/M
+r in [0.1804484199, 0.1804484200]
+Initial radius and series tail per coordinate, units of 1/D: 8 1
+Certified final l1 error < 1.4e-32
+Stocks at T0 (each member): [0.64781188114, 0.64781188115] [0.47896302644, 0.47896302645]
+Live density at T0 < 1/10000000000000000000
+Upper normalized drifts 0,1,2,3,O: -13/125 -13/125 -61/375 -61/375 -69/250
+delta, beta, beta/delta: 13/125 43/375 43/39
+Remaining total hits/V strictly below 43/390000000000000000000
+H each terminal stock [0.647811881, 0.647811882] hit fraction [0.607386738, 0.607386739]
+L each terminal stock [0.478963026, 0.478963027] hit fraction [0.129158133, 0.129158134]
+Total/V terminal stock [2.253549815, 2.253549816] hit fraction [0.487829587, 0.487829588]
+
+M/D
+r in [0.0900849852, 0.0900849853]
+Initial radius and series tail per coordinate, units of 1/D: 8 1
+Certified final l1 error < 1.4e-32
+Stocks at T0 (each member): [0.98203005954, 0.98203005955] [0.41328821116, 0.41328821117]
+Live density at T0 < 11/100000000000
+Upper normalized drifts 0,1,2,3,O: -11/225 -11/225 -121/900 -121/900 -1011/4000
+delta, beta, beta/delta: 11/225 32/225 32/11
+Remaining total hits/V strictly below 1/3125000000
+H each terminal stock [0.982030059, 0.982030060] hit fraction [0.404830266, 0.404830268]
+L each terminal stock [0.413288210, 0.413288212] hit fraction [0.248566888, 0.248566890]
+Total/V terminal stock [2.790636540, 2.790636542] hit fraction [0.365764422, 0.365764423]
+
+M/M minus M/D overall (percentage points): [12.2065164, 12.2065166]
+PASS: both deterministic box certificates and all comparisons.

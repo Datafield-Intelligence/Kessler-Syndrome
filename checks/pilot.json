@@ -1,0 +1,15 @@
+{
+  "version":"D0_v0.1",
+  "density_hundredths":[65,75,80,85,90,100,110],
+  "regional_volume":[400,1600,6400],
+  "replications_per_cell":500,
+  "jobs":84,
+  "total_histories":42000,
+  "seed_base":730000000,
+  "seed_stride":10000,
+  "early_barrier":"ceil(6*N^(1/4)) live including originals",
+  "exceedance_percent":[2,5,10],
+  "cap":null,
+  "follow":"extinction",
+  "inference":"pointwise Wilson 95% for each proportion; mean +/- Student t 95% MC half-width; independent Newcombe score difference for MD minus MM"
+}
